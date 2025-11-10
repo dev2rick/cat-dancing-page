@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Cat Body -->
+  <ellipse cx="100" cy="120" rx="50" ry="60" fill="#ff9a56" />
+
+  <!-- Cat Head -->
+  <circle cx="100" cy="70" r="40" fill="#ff9a56" />
+
+  <!-- Left Ear -->
+  <polygon points="70,45 60,20 85,50" fill="#ff9a56" />
+  <polygon points="72,45 68,30 80,48" fill="#ffb380" />
+
+  <!-- Right Ear -->
+  <polygon points="130,45 140,20 115,50" fill="#ff9a56" />
+  <polygon points="128,45 132,30 120,48" fill="#ffb380" />
+
+  <!-- Left Eye -->
+  <ellipse cx="85" cy="65" rx="8" ry="12" fill="#2c3e50" />
+  <circle cx="85" cy="63" r="3" fill="white" />
+
+  <!-- Right Eye -->
+  <ellipse cx="115" cy="65" rx="8" ry="12" fill="#2c3e50" />
+  <circle cx="115" cy="63" r="3" fill="white" />
+
+  <!-- Nose -->
+  <polygon points="100,78 95,85 105,85" fill="#e74c3c" />
+
+  <!-- Mouth -->
+  <path d="M 100 85 Q 90 90 85 88" stroke="#2c3e50" stroke-width="2" fill="none" />
+  <path d="M 100 85 Q 110 90 115 88" stroke="#2c3e50" stroke-width="2" fill="none" />
+
+  <!-- Whiskers Left -->
+  <line x1="60" y1="70" x2="75" y2="68" stroke="#2c3e50" stroke-width="1.5" />
+  <line x1="60" y1="75" x2="75" y2="75" stroke="#2c3e50" stroke-width="1.5" />
+  <line x1="60" y1="80" x2="75" y2="82" stroke="#2c3e50" stroke-width="1.5" />
+
+  <!-- Whiskers Right -->
+  <line x1="140" y1="70" x2="125" y2="68" stroke="#2c3e50" stroke-width="1.5" />
+  <line x1="140" y1="75" x2="125" y2="75" stroke="#2c3e50" stroke-width="1.5" />
+  <line x1="140" y1="80" x2="125" y2="82" stroke="#2c3e50" stroke-width="1.5" />
+
+  <!-- Belly -->
+  <ellipse cx="100" cy="130" rx="35" ry="45" fill="#ffcba4" />
+
+  <!-- Left Paw -->
+  <ellipse cx="75" cy="170" rx="12" ry="18" fill="#ff9a56" />
+  <ellipse cx="75" cy="175" rx="10" ry="8" fill="#ffb380" />
+
+  <!-- Right Paw -->
+  <ellipse cx="125" cy="170" rx="12" ry="18" fill="#ff9a56" />
+  <ellipse cx="125" cy="175" rx="10" ry="8" fill="#ffb380" />
+
+  <!-- Left Arm -->
+  <ellipse cx="70" cy="110" rx="10" ry="25" fill="#ff9a56" transform="rotate(-20 70 110)" />
+
+  <!-- Right Arm -->
+  <ellipse cx="130" cy="110" rx="10" ry="25" fill="#ff9a56" transform="rotate(20 130 110)" />
+
+  <!-- Tail -->
+  <path d="M 140 130 Q 170 120 180 140 Q 185 155 175 165" stroke="#ff9a56" stroke-width="15" fill="none" stroke-linecap="round" />
+</svg>
